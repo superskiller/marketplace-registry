@@ -1,0 +1,16 @@
+{
+  "id": "aibos-web",
+  "kind": "app",
+  "name": "AIBOS Club",
+  "version": "1.0.0",
+  "runtimeMode": "web_iframe",
+  "commerceKind": "none",
+  "entryUrl": "https://app.aibos.club",
+  "firstParty": true,
+  "mobileSupported": true,
+  "webSupported": true,
+  "author": "SuperSkiller.com ZRt.",
+  "descriptionHu": "Vezetői AI operációs rendszer a WebPass-ban",
+  "descriptionEn": "Executive AI Business OS inside WebPass",
+  "permissions": ["web:browse", "ui:read"]
+}

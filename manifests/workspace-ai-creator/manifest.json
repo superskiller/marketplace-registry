@@ -1,0 +1,15 @@
+{
+  "id": "workspace-ai-creator",
+  "kind": "workspace",
+  "name": "AI Creator & Media Workspace",
+  "version": "1.0.0",
+  "runtimeMode": "declarative_json",
+  "commerceKind": "none",
+  "firstParty": true,
+  "mobileSupported": true,
+  "webSupported": true,
+  "author": "SuperSkiller.com ZRt.",
+  "descriptionHu": "Előre összeállított munkatér-sablon CopyPass, DrivePass, EditPass és WebPass modulokkal",
+  "descriptionEn": "Pre-configured workspace template with CopyPass, DrivePass, EditPass and WebPass",
+  "permissions": ["workspaces:write"]
+}

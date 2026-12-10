@@ -1,0 +1,16 @@
+{
+  "id": "superskiller-web",
+  "kind": "app",
+  "name": "SuperSkiller",
+  "version": "1.0.0",
+  "runtimeMode": "web_iframe",
+  "commerceKind": "none",
+  "entryUrl": "https://app.superskiller.com",
+  "firstParty": true,
+  "mobileSupported": true,
+  "webSupported": true,
+  "author": "SuperSkiller.com ZRt.",
+  "descriptionHu": "AI Készségek & munkaterek közvetlenül a WebPass keretben",
+  "descriptionEn": "AI Skills & workspaces embedded inside WebPass",
+  "permissions": ["web:browse", "ui:read"]
+}

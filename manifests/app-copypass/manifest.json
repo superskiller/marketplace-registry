@@ -1,0 +1,16 @@
+{
+  "id": "app-copypass",
+  "kind": "app",
+  "name": "CopyPass",
+  "version": "2.9.2",
+  "runtimeMode": "native_bundled",
+  "commerceKind": "none",
+  "repoUrl": "https://github.com/superskiller/app-copypass",
+  "firstParty": true,
+  "mobileSupported": true,
+  "webSupported": false,
+  "author": "SuperSkiller.com ZRt.",
+  "descriptionHu": "Kapacitás-tervező & BLAKE3 hitelesített okos másoló / áthelyező modul",
+  "descriptionEn": "Smart capacity planner & BLAKE3 verified copy/move engine",
+  "permissions": ["vfs:read", "vfs:write", "transfer:run", "vault:catalog"]
+}

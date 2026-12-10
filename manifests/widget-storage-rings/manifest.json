@@ -1,0 +1,16 @@
+{
+  "id": "widget-storage-rings",
+  "kind": "widget",
+  "name": "Storage Rings Widget",
+  "version": "1.0.0",
+  "runtimeMode": "declarative_json",
+  "commerceKind": "none",
+  "repoUrl": "https://github.com/superskiller/space-chrome",
+  "firstParty": true,
+  "mobileSupported": true,
+  "webSupported": true,
+  "author": "SuperSkiller.com ZRt.",
+  "descriptionHu": "Kompakt körgyűrűs tárhely- és felhő-kvóta kijelző a Space Deck fejlécbe",
+  "descriptionEn": "Compact radial storage & cloud quota meter for Space Deck",
+  "permissions": ["ui:read", "storage:stats"]
+}

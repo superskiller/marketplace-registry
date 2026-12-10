@@ -1,0 +1,16 @@
+{
+  "id": "ai2know-web",
+  "kind": "app",
+  "name": "AI2Know",
+  "version": "1.0.0",
+  "runtimeMode": "web_iframe",
+  "commerceKind": "none",
+  "entryUrl": "https://app.ai2know.it",
+  "firstParty": true,
+  "mobileSupported": true,
+  "webSupported": true,
+  "author": "SuperSkiller.com ZRt.",
+  "descriptionHu": "AI tudásbázis és tudásgráf a WebPass keretben",
+  "descriptionEn": "AI knowledge base embedded in WebPass",
+  "permissions": ["web:browse", "ui:read"]
+}
