@@ -18,6 +18,15 @@
     "author": { "type": "string" },
     "descriptionHu": { "type": "string" },
     "descriptionEn": { "type": "string" },
+    "nativeAppId": { "type": "string" },
+    "workspacePreset": {
+      "type": "object",
+      "properties": {
+        "installedApps": { "type": "array", "items": { "type": "string" } },
+        "pinnedWidgets": { "type": "array", "items": { "type": "string" } },
+        "color": { "type": "string" }
+      }
+    },
     "permissions": {
       "type": "array",
       "items": { "type": "string" }

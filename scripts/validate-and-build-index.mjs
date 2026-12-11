@@ -93,6 +93,37 @@ for (const dir of entries.sort((a, b) => a.name.localeCompare(b.name))) {
     }
   }
 
+  // Optional fields validation: nativeAppId & workspacePreset
+  if (m.nativeAppId !== undefined && typeof m.nativeAppId !== "string") {
+    errors.push(`${dir.name}: nativeAppId must be a string`);
+  }
+  if (m.workspacePreset !== undefined) {
+    if (
+      typeof m.workspacePreset !== "object" ||
+      m.workspacePreset === null ||
+      Array.isArray(m.workspacePreset)
+    ) {
+      errors.push(`${dir.name}: workspacePreset must be an object`);
+    } else {
+      const wp = m.workspacePreset;
+      if (
+        !Array.isArray(wp.installedApps) ||
+        !wp.installedApps.every((x) => typeof x === "string")
+      ) {
+        errors.push(`${dir.name}: workspacePreset.installedApps must be an array of strings`);
+      }
+      if (
+        !Array.isArray(wp.pinnedWidgets) ||
+        !wp.pinnedWidgets.every((x) => typeof x === "string")
+      ) {
+        errors.push(`${dir.name}: workspacePreset.pinnedWidgets must be an array of strings`);
+      }
+      if (wp.color !== undefined && typeof wp.color !== "string") {
+        errors.push(`${dir.name}: workspacePreset.color must be a string`);
+      }
+    }
+  }
+
   items.push(m);
 }
 

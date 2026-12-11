@@ -9,6 +9,7 @@
   "firstParty": true,
   "mobileSupported": true,
   "webSupported": false,
+  "nativeAppId": "copypass",
   "author": "SuperSkiller.com ZRt.",
   "descriptionHu": "Kapacitás-tervező & BLAKE3 hitelesített okos másoló / áthelyező modul",
   "descriptionEn": "Smart capacity planner & BLAKE3 verified copy/move engine",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T17:24:12.841Z",
+  "generatedAt": "2026-12-11T21:20:14.664Z",
   "centralHubUrl": "https://github.com/superskiller/skillpass-space",
   "registryUrl": "https://superskiller.github.io/marketplace-registry/index.json",
   "items": [
@@ -53,6 +53,7 @@
       "firstParty": true,
       "mobileSupported": true,
       "webSupported": false,
+      "nativeAppId": "copypass",
       "author": "SuperSkiller.com ZRt.",
       "descriptionHu": "Kapacitás-tervező & BLAKE3 hitelesített okos másoló / áthelyező modul",
       "descriptionEn": "Smart capacity planner & BLAKE3 verified copy/move engine",
@@ -80,6 +81,24 @@
       "permissions": [
         "web:browse",
         "ui:read"
+      ]
+    },
+    {
+      "id": "webshop-superskiller-hw",
+      "kind": "webshop",
+      "name": "SuperSkiller Hardware & Books",
+      "version": "1.0.0",
+      "runtimeMode": "external_browser",
+      "commerceKind": "physical_goods",
+      "entryUrl": "https://superskiller.com",
+      "firstParty": true,
+      "mobileSupported": true,
+      "webSupported": true,
+      "author": "SuperSkiller.com ZRt.",
+      "descriptionHu": "Fizikai eszközök, könyvek és SuperSkiller kiadványok",
+      "descriptionEn": "Physical hardware, books, and SuperSkiller editions",
+      "permissions": [
+        "web:browse"
       ]
     },
     {
@@ -114,6 +133,19 @@
       "author": "SuperSkiller.com ZRt.",
       "descriptionHu": "Előre összeállított munkatér-sablon CopyPass, DrivePass, EditPass és WebPass modulokkal",
       "descriptionEn": "Pre-configured workspace template with CopyPass, DrivePass, EditPass and WebPass",
+      "workspacePreset": {
+        "installedApps": [
+          "copypass",
+          "drives",
+          "editpass",
+          "webpass"
+        ],
+        "pinnedWidgets": [
+          "storage-rings",
+          "recent-transfers"
+        ],
+        "color": "#2563eb"
+      },
       "permissions": [
         "workspaces:write"
       ]

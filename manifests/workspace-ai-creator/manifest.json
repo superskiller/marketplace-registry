@@ -11,5 +11,10 @@
   "author": "SuperSkiller.com ZRt.",
   "descriptionHu": "Előre összeállított munkatér-sablon CopyPass, DrivePass, EditPass és WebPass modulokkal",
   "descriptionEn": "Pre-configured workspace template with CopyPass, DrivePass, EditPass and WebPass",
+  "workspacePreset": {
+    "installedApps": ["copypass", "drives", "editpass", "webpass"],
+    "pinnedWidgets": ["storage-rings", "recent-transfers"],
+    "color": "#2563eb"
+  },
   "permissions": ["workspaces:write"]
 }
